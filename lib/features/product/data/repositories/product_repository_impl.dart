@@ -6,6 +6,8 @@ import 'package:flutter_app/features/product/domain/entities/product_result.dart
 import 'package:flutter_app/features/product/domain/repositories/product_repository.dart';
 
 
+/// Bản rút gọn: CHỈ còn đọc danh sách sản phẩm (GET /products). Các thao tác
+/// tạo/sửa/xóa sản phẩm đã được lược bỏ khỏi bản này.
 class ProductRepositoryImpl implements ProductRepository {
   Map<String, dynamic> _asMap(dynamic value) {
     if (value is Map<String, dynamic>) return value;

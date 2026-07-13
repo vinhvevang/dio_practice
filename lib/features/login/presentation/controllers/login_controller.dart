@@ -5,6 +5,7 @@ import 'package:flutter_app/routes/app_routes.dart';
 import 'package:get/get.dart';
 
 
+
 class LoginController extends GetxController {
   final AuthUseCase _authUseCase = Get.find<AuthUseCase>();
   final formKey = GlobalKey<FormState>();

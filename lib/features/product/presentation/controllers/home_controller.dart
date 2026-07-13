@@ -8,9 +8,10 @@ import 'package:flutter_app/routes/app_routes.dart';
 import 'package:get/get.dart';
 
 
-/// Controller cho màn Home - CHỈ lo 2 việc: tải danh sách sản phẩm (có phân
-/// trang, kéo xuống làm mới, cuộn tới cuối tự tải thêm) và đăng xuất. Không
-/// build Widget nào ở đây (đó là việc của home_page.dart).
+/// Controller cho màn Home - bản rút gọn CHỈ lo 2 việc: tải danh sách sản
+/// phẩm (có phân trang, kéo xuống làm mới, cuộn tới cuối tự tải thêm) và
+/// đăng xuất. Đã bỏ giỏ hàng, danh mục, tìm kiếm, lọc giá, thêm/sửa/xóa sản
+/// phẩm so với bản đầy đủ.
 class HomeController extends GetxController {
   final _productUseCase = Get.find<ProductUseCase>();
 

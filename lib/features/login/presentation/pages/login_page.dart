@@ -1,6 +1,5 @@
 
 import 'package:flutter/material.dart';
-import 'package:flutter_app/core/widgets/app_images.dart';
 import 'package:flutter_app/core/widgets/app_text_field.dart';
 import 'package:flutter_app/features/login/presentation/controllers/login_controller.dart';
 import 'package:flutter_svg/svg.dart';
@@ -29,14 +28,14 @@ class LoginPage extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Container(
-                    height: 100,
-                    width: 200,
-                    child: SvgPicture.asset(
-                      AppImages.biglogo,
-                      fit: BoxFit.contain,
-                    ),
-                  ),
+                  // Container(
+                  //   height: 100,
+                  //   width: 200,
+                  //   child: SvgPicture.asset(
+                  //     AppImages.biglogo,
+                  //     fit: BoxFit.contain,
+                  //   ),
+                  // ),
                   AppTextFormField(
                     controller: controller.usernameController,
                     focusNode: controller.usernameFocusNode,
